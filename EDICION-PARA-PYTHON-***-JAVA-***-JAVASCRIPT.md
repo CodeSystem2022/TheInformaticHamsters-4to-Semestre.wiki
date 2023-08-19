@@ -6,7 +6,7 @@
 
 **JAVA**
 -------------------------------------------------------------------------------------------------------------------------------------------------
-1. **[SEMANA 1]([SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes))**
+1. **[SEMANA 1 - SISTEMAS ESTUDIANTES](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)**
 
 **JAVASCRIPT**
 ------------------------------------------------------------------------------------------------------------------------------------------------
