@@ -4,7 +4,7 @@
 
 </div>
 
-**JAVA**
+**JAVA
 -------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - SISTEMA ESTUDIANTES](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)
 
@@ -17,7 +17,7 @@
 1.5 Comenzamos con las pruebas.<br>
 </details>
 
-**JAVASCRIPT**
+**JAVASCRIPT
 ------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
 
@@ -29,7 +29,7 @@
 1.4 Mostrando detalles finales.<br>
 </details>
 
-**PYTHON**
+**PYTHON
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
 
