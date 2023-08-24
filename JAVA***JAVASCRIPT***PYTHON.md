@@ -19,7 +19,7 @@
 
 **JAVASCRIPT**
 ------------------------------------------------------------------------------------------------------------------------------------------------
-1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
+1. [SEMANA 1 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
 
 <details>
 <summary> Clase 01 - E-commerce Básico Parte 01 - 14 de Agosto de 2023.</summary><br>
