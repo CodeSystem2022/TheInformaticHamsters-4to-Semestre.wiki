@@ -10,6 +10,8 @@
 
 **JAVASCRIPT**
 ------------------------------------------------------------------------------------------------------------------------------------------------
+1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
 
 **PYTHON**
 ----------------------------------------------------------------------------------------------------------------------------------------
+1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
