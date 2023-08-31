@@ -17,6 +17,15 @@
 1.5 Comenzamos con las pruebas.<br>
 </details>
 
+2. [SEMANA 2 - SISTEMA DE ESTUDIANTES CON SPRING BOOT](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Leccion01)
+
+<details>
+<summary> Clase 02 - Sistema Estudiantes con Spring Boot - 23 de Agosto de 2023.</summary><br>
+2.1 Comenzamos configurando Spring -> Parte 1 y 2
+2.3  Configuración de la base de datos en Spring -> Parte 1 y 2
+2.4 Quitamos los errores y ejecutamos
+</details>
+
 **JAVASCRIPT**
 ------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
