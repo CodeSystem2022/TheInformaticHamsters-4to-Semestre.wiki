@@ -21,9 +21,9 @@
 
 <details>
 <summary> Clase 02 - Sistema Estudiantes con Spring Boot - 23 de Agosto de 2023.</summary><br>
-2.1 Comenzamos configurando Spring -> Parte 1 y 2
-2.3  Configuración de la base de datos en Spring -> Parte 1 y 2
-2.4 Quitamos los errores y ejecutamos
+2.1 Comenzamos configurando Spring -> Parte 1 y 2 <br>
+2.3  Configuración de la base de datos en Spring -> Parte 1 y 2 <br>
+2.4 Quitamos los errores y ejecutamos <br>
 </details>
 
 **JAVASCRIPT**
