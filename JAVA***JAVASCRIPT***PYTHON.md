@@ -26,13 +26,21 @@
 2.4 Quitamos los errores y ejecutamos <br>
 </details>
 
-3. [SEMANA 23 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
+3. [SEMANA 3 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
 
 <details>
 <summary> Clase 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2 - 30 de Agosto de 2023.</summary><br>
 3.1 Teoría -> Creación del paquete modelo y la clase entidad Estudiante = Parte 1, 2 y 3 <br>
 3.2 Creación del paquete repositorio y la Interface -> EstudianteRepositorio = Parte 1, 2 y 3 <br>
 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio <br>
+</details>
+
+4. [SEMANA 4 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
+
+<details>
+<summary> Clase 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3 - 06 de Septiembre de 2023.</summary><br>
+4.1 Implementación de la Interface IEstudianteServicio = Parte 1, 2 y 3 <br>
+4.2 Comenzamos con la capa de presentación = Parte 1, 2, 3 y 4 <br>
 </details>
 
 **JAVASCRIPT**
@@ -55,6 +63,16 @@
 2.2 Código de carrito.<br>
 2.3 Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro colaborador.<br>
 
+3. [SEMANA 4 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT)
+
+<details>
+<summary> Clase 03 E-commerce Básico Parte 03 - 04 de Septiembre de 2023.</summary><br>
+3.1 Avanzamos con el Body <br>
+3.2 Avanzamos con el Footer <br>
+3.3 Configuramos las cantidades de productos <br>
+3.4 Botones de suma y resta de productos <br>
+3.5 Calcular el total de la compra <br>
+3.6 Eliminar productos del modal: Partes 1 y 2 <br>
 </details>
 
 **PYTHON**
@@ -72,7 +90,7 @@
 1.7 Prueba final<br>
 </details>
 
-1. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Tecnicatura4S/ProyectoPython/Clase01)
+2. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Tecnicatura4S/ProyectoPython/Clase01)
 
 <details>
 <summary> Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1 - 28 de Agosto de 2023. </summary><br>
@@ -83,6 +101,16 @@
 2.5 Valor Infinito Positivo y negativo. <br>
 </details>
 
+3. [SEMANA 4](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Tecnicatura4S/ProyectoPython/Clase01)
+
+<details>
+<summary> Clase 02 Profundizando en Python con Sistemas Numéricos y String -> Parte 2 - 04 de Septiembre de 2023. </summary><br>
+1.1 Tipo NaN (Not a Number)<br>
+1.2 Tipo Bool: Partes 1, 2, 3, 4 y 5<br>
+1.3 Concatenación de String<br>
+1.4 Clase help(): Partes 1 y 2<br>
+</details>
+
 **NODE**
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
@@ -91,4 +119,12 @@
 <summary> Clase 03 Comenzamos con pruebas en ejecución - 30 de Agosto de 2023. </summary><br>
 3.1 Función flecha con template String. <br>
 3.2 Utilizamos el setTimeOut y hacemos pruebas en ejecución. <br>
+</details>
+
+2. [SEMANA 4](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
+
+<details>
+<summary> Clase 04 Profundizamos la teoria en Node - 06 de Septiembre de 2023. </summary><br>
+4.1 Aclarando teorías<br>
+4.2 EventLoop -> bucle de elementos Parte 1 y 2<br>
 </details>
