@@ -26,7 +26,7 @@
 2.4 Quitamos los errores y ejecutamos <br>
 </details>
 
-3. [SEMANA 3 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
+ 3. [SEMANA 3 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
 
 <details>
 <summary> Clase 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2 - 30 de Agosto de 2023.</summary><br>
@@ -35,7 +35,7 @@
 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio <br>
 </details>
 
-4. [SEMANA 4 - SISTEMA DE ESTUDIANTES CON SPRING BOOT]
+4. [SEMANA 4 - SISTEMA DE ESTUDIANTES CON SPRING BOOT](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)
 
 <details>
 <summary> Clase 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3 - 06 de Septiembre de 2023.</summary><br>
