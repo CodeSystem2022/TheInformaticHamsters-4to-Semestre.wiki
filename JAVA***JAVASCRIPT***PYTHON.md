@@ -62,6 +62,7 @@
 2.1 Código de botón de compra.<br>
 2.2 Código de carrito.<br>
 2.3 Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro colaborador.<br>
+</details>
 
 3. [SEMANA 4 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT)
 
