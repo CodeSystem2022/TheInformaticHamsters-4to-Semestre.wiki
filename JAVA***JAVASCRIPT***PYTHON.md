@@ -81,7 +81,7 @@
 1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
 
 <details>
-<summary> Clase 01 - 14 de Agosto de 2023. </summary><br>
+<summary> Clase 01 Laboratorio con Python - 14 de Agosto de 2023. </summary><br>
 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML<br>
 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql<br>
 1.3 Vamos a avanzar con la clase entidad Usuario<br>
