@@ -150,7 +150,7 @@
 4.2 EventLoop -> bucle de elementos Parte 1 y 2<br>
 </details>
 
-3. [SEMANA 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
+3. [SEMANA 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo))
 
 <details>
 <summary> Clase 05 Ejecutamos viendo la asincronía de Node - 13 de Septiembre de 2023. </summary><br>
@@ -158,4 +158,13 @@
 5.2 Creamos un setInterval iterado como un ciclo for<br>
 5.3 Creamos un error<br>
 5.4 Ejecutamos para aclarar conceptos<br>
+</details>
+
+4. [SEMANA 6](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
+
+<details>
+<summary> Clase 06 Variables de Entorno - 20 de Septiembre de 2023. </summary><br>
+6.1 Configurar variables de entorno<br>
+6.2 Pruebas para aclarar conceptos<br>
+6.3 Buenas prácticas en Node<br>
 </details>
