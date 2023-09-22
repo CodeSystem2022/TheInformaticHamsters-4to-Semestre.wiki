@@ -38,9 +38,21 @@
 4. [SEMANA 4 - SISTEMA DE ESTUDIANTES CON SPRING BOOT](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)
 
 <details>
-<summary> Clase 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3 - 06 de Septiembre de 2023.</summary><br>
+<summary> Clase 4: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3 - 06 de Septiembre de 2023.</summary><br>
 4.1 Implementación de la Interface IEstudianteServicio = Parte 1, 2 y 3 <br>
 4.2 Comenzamos con la capa de presentación = Parte 1, 2, 3 y 4 <br>
+</details>
+
+5. [SEMANA 5 - APLICACION DE SISTEMA ESTUDIANTES CON SPRING BOOT](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)
+
+<details>
+<summary> Clase 05 - Aplicación Sistema Estudiantes con Spring Boot -> Parte 4 - 13 de Septiembre de 2023.</summary><br>
+5.1 Orientación hacía la buena configuración.<br>
+5.2 Aplicación en las teorías.<br>
+5.3 Teoría y menú.<br>
+5.4 Comenzamos con el Método ejecutarOpciones.<br>
+5.5 Ejecutamos y hacemos todas las pruebas.<br>
+
 </details>
 
 **JAVASCRIPT**
