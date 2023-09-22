@@ -88,6 +88,14 @@
 3.6 Eliminar productos del modal: Partes 1 y 2 <br>
 </details>
 
+4. [SEMANA 5 - E -COMMERCE](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT)
+
+<details>
+<summary> Clase 04 E-commerce Básico Parte 04 - 11 de Septiembre de 2023.</summary><br>
+4.1 Contador de productos en el botón del carrito.<br>
+4.2 Comenzamos con el método de pago -> Parte : 1, 2, 3, 4, 5, 6, 7, 8 .<br>
+</details>
+
 **PYTHON**
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
