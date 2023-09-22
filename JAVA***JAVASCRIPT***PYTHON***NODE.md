@@ -93,7 +93,7 @@
 <details>
 <summary> Clase 04 E-commerce Básico Parte 04 - 11 de Septiembre de 2023.</summary><br>
 4.1 Contador de productos en el botón del carrito.<br>
-4.2 Comenzamos con el método de pago -> Parte : 1, 2, 3, 4, 5, 6, 7, 8 .<br>
+4.2 Comenzamos con el método de pago -> Parte : 1, 2, 3, 4, 5, 6, 7, 8 <br>
 </details>
 
 **PYTHON**
