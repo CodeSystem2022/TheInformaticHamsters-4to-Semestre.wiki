@@ -55,6 +55,16 @@
 
 </details>
 
+6. [SEMANA 6 -PROYECTO TIENDA DE LIBROS CON SPRINGBOOT y SWING](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Tienda%20de%20Libros%20con%20SpringBoot)
+
+<details>
+<summary> Clase 06 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01 - 20 de Septiembre de 2023.</summary><br>
+6.1 Comenzamos presentando el brief del proyecto.<br>
+6.2 Configuración y descarga del proyecto.<br>
+6.3 Abrimos el proyecto y configuramos : Parte 1, 2, 3.<br>
+
+</details>
+
 **JAVASCRIPT**
 ------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
