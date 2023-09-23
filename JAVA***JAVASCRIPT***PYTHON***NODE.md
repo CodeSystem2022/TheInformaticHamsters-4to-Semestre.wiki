@@ -160,7 +160,7 @@
 4.2 EventLoop -> bucle de elementos Parte 1 y 2<br>
 </details>
 
-3. [SEMANA 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo))
+3. [SEMANA 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
 
 <details>
 <summary> Clase 05 Ejecutamos viendo la asincronía de Node - 13 de Septiembre de 2023. </summary><br>
