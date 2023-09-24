@@ -135,11 +135,22 @@
 3. [SEMANA 4](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Tecnicatura4S/ProyectoPython/Clase01)
 
 <details>
-<summary> Clase 02 Profundizando en Python con Sistemas Numéricos y String -> Parte 2 - 04 de Septiembre de 2023. </summary><br>
+<summary> Clase 03 Profundizando en Python con Sistemas Numéricos y String -> Parte 2 - 04 de Septiembre de 2023. </summary><br>
 1.1 Tipo NaN (Not a Number)<br>
 1.2 Tipo Bool: Partes 1, 2, 3, 4 y 5<br>
 1.3 Concatenación de String<br>
 1.4 Clase help(): Partes 1 y 2<br>
+</details>
+
+4. [SEMANA 6](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
+
+<details>
+<summary>  Clase 05 Profundizando en String - 18 de Septiembre de 2023. </summary><br>
+5.1 Documentación -> doc string<br>
+5.2 Dunder doc (__doc__) -> parte 1 y 2<br>
+5.3 String inmutables<br>
+5.4 Método join para colecciones a cadenas -> Parte 1 y 2<br>
+5.5 Método split cadena a lista -> Parte 1 y 2<br>
 </details>
 
 **NODE**
