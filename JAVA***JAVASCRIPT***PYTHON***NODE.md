@@ -4,7 +4,8 @@
 
 </div>
 
-**JAVA**
+**JAVA** <a href="https://www.java.com/"><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/java_original_wordmark_logo_icon_146459.png" alt="Java" width="90" height="90"></a>
+
 -------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - SISTEMA ESTUDIANTES](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Sistema%20Estudiantes)
 
@@ -65,7 +66,8 @@
 
 </details>
 
-**JAVASCRIPT**
+**JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - E-COMMERCE ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Semana01)
 
@@ -106,7 +108,8 @@
 4.2 Comenzamos con el método de pago -> Parte : 1, 2, 3, 4, 5, 6, 7, 8 <br>
 </details>
 
-**PYTHON**
+**PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
 
@@ -153,7 +156,7 @@
 5.5 Método split cadena a lista -> Parte 1 y 2<br>
 </details>
 
-**NODE**
+**NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
 
