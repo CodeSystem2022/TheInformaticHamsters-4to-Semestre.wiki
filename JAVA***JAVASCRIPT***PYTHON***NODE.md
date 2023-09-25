@@ -109,6 +109,20 @@
 4.2 Comenzamos con el método de pago -> Parte : 1, 2, 3, 4, 5, 6, 7, 8 <br>
 </details>
 
+5. [SEMANA 6 - NUEVO PROYECTO - PERN STACK](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
+
+<details>
+<summary> Clase 05 Proyecto con Stack Pern por Daniel Guerrero -> Parte 1 - 20 de Septiembre de 2023.</summary><br>
+5.1 Introducción al proyecto -> Parte 1 y 2<br>
+5.2 Instalación de dependencias para producción -> npm init -y<br>
+5.3 Instalación de dependencias para desarrollo -> npm i nodemon eslint -D<br>
+5.4 Creación de las carpetas para el backend<br>
+5.5 Creación de la carpeta para la base de datos<br>
+5.6 Creación del servidor de express<br>
+5.7 Lanzamiento del servidor -> Parte 1 y 2<br>
+5.8 Añadiendo cosas al servidor -> Parte 1, 2 y 3<br>
+</details>
+
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
 
