@@ -199,6 +199,18 @@
 5.5 Método split cadena a lista -> Parte 1 y 2<br>
 </details>
 
+5. [SEMANA 7](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
+
+<details>
+<summary> Clase 06 Profundizando en String -> Parte 2 </summary><br>
+6.1 Parámetro posicional de tipo String<br>
+6.2 Avanzamos desde una tupla<br>
+6.3 Uso del método format() -> utilizamos place holder Parte 1, 2, 3<br>
+6.4 Uso del template litera<br>
+6.5 Uso del método print() para dar formato en la salida
+6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
+</details>
+
 
 **NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -235,17 +247,4 @@
 6.1 Configurar variables de entorno<br>
 6.2 Pruebas para aclarar conceptos<br>
 6.3 Buenas prácticas en Node<br>
-</details>
-
-
-5. [SEMANA 7](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
-
-<details>
-<summary> Clase 06 Profundizando en String -> Parte 2 </summary><br>
-6.1 Parámetro posicional de tipo String<br>
-6.2 Avanzamos desde una tupla<br>
-6.3 Uso del método format() -> utilizamos place holder Parte 1, 2, 3<br>
-6.4 Uso del template litera<br>
-6.5 Uso del método print() para dar formato en la salida
-6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
 </details>
