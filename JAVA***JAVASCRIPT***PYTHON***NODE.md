@@ -66,6 +66,19 @@
 
 </details>
 
+7. [SEMANA 7 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 02](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Tienda%20de%20Libros%20con%20SpringBoot)
+
+<details>
+<summary> Clase 07 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 02 </summary><br>
+7.1 Clase entidad Libro <br>
+7.2 Creación de la tabla libro en la base de datos<br>
+7.3 Capa de Datos -> JpaRepository <br>
+7.4 Capa de Servicio -> Esto es de buenas prácticas <br>
+7.5 Capa de Presentación -> Swing <br>
+7.6 Constructor para la inyección de dependencias de Spring <br>
+
+</details>
+
 
 **JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
 
@@ -122,6 +135,20 @@
 5.7 Lanzamiento del servidor -> Parte 1 y 2<br>
 5.8 Añadiendo cosas al servidor -> Parte 1, 2 y 3<br>
 </details>
+
+6. [SEMANA 7 - Proyecto con stack pern por Daniel Guerrero -> Parte 2 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
+
+<details>
+<summary> Clase 06 Proyecto con stack pern por Daniel Guerrero -> Parte 2 </summary><br>
+6.1 Conexión con la base de datos<br>
+6.2 Comenzamos con la conexión de crearTareas -> Parte 1, 2, 3, 4 <br>
+6.3 Método para listarTareas -> en plural <br>
+6.4 Método para obtener tarea -> listarTarea => ahora en singular <br>
+6.5 Método eliminarTarea<br>
+6.6 Método actualizarTarea <br>
+
+</details>
+
 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
@@ -208,4 +235,17 @@
 6.1 Configurar variables de entorno<br>
 6.2 Pruebas para aclarar conceptos<br>
 6.3 Buenas prácticas en Node<br>
+</details>
+
+
+5. [SEMANA 7](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
+
+<details>
+<summary> Clase 06 Profundizando en String -> Parte 2 </summary><br>
+6.1 Parámetro posicional de tipo String<br>
+6.2 Avanzamos desde una tupla<br>
+6.3 Uso del método format() -> utilizamos place holder Parte 1, 2, 3<br>
+6.4 Uso del template litera<br>
+6.5 Uso del método print() para dar formato en la salida
+6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
 </details>
