@@ -157,7 +157,7 @@
 
 </details>
 
-7. [SEMANA 8 - Proyecto con stack pern por Daniel Guerrero -> Parte 2 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
+7. [SEMANA 8 - Proyecto con stack pern por Daniel Guerrero -> Parte 3 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
 
 <details>
 <summary> Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3 </summary><br>
