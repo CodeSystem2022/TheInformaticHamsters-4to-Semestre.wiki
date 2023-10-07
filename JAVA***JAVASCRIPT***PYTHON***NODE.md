@@ -76,7 +76,15 @@
 7.4 Capa de Servicio -> Esto es de buenas prácticas <br>
 7.5 Capa de Presentación -> Swing <br>
 7.6 Constructor para la inyección de dependencias de Spring <br>
+</details>
 
+8. [SEMANA 8 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Tienda%20de%20Libros%20con%20SpringBoot)
+
+<details>
+<summary> Clase 08 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03 </summary><br>
+8.1 Continuamos con el constructor y el método iniciarForma() <br>
+8.2 Terminando con el main <br>
+8.3 Avanzamos con swing y la tabla -> JTable <br>
 </details>
 
 
@@ -149,6 +157,20 @@
 
 </details>
 
+7. [SEMANA 8 - Proyecto con stack pern por Daniel Guerrero -> Parte 2 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
+
+<details>
+<summary> Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3 </summary><br>
+7.1 Registro -> Archivo auth.routes.js => signup<br>
+7.2 Utilización de bcrypt para proteger el password<br>
+7.3 Creación del token -> conectando con el frontend<br>
+7.4 Cookies -> Guardar el token en una cookie<br>
+7.5 Creación de un middleware -> auth.middleware.js<br>
+
+
+</details>
+
+
 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
@@ -211,6 +233,14 @@
 6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
 </details>
 
+6. [SEMANA 8](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Semana_01)
+
+<details>
+<summary> Clase 07 Proyecto en Python -> será para analizar el código </summary><br>
+7.1 Proyecto en Python by Virginia Castellano -> Presentación<br>
+7.2 Abriendo un poco el código y explicando lo que sucede<br>
+</details>
+
 
 **NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -247,4 +277,15 @@
 6.1 Configurar variables de entorno<br>
 6.2 Pruebas para aclarar conceptos<br>
 6.3 Buenas prácticas en Node<br>
+</details>
+
+6. [SEMANA 8](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
+
+<details>
+<summary> Clase 08 callbacks -> Cómo gestionar algo asíncrono </summary><br>
+8.1 Comencemos creando carpeta, archivo y código<br>
+8.2 Creamos asincronía con el setTimeout<br>
+8.3 Generamos un callback<br>
+8.4 Hacemos cambios hacía un algoritmo más complejo<br>
+8.5 Últimas pruebas -> aclaramos conceptos, variables compartidas y error<br>
 </details>
