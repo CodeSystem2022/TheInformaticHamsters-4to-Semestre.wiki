@@ -96,6 +96,21 @@
 9.3 Acción del botón Agregar -> Agregar libro con Swing <br>
 </details>
 
+10. [SEMANA 10 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Tienda%20de%20Libros%20con%20SpringBoot)
+
+<details>
+<summary> Clase 10 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05 -  18 de octubre de 2023 </summary><br>
+10.1 Comenzamos a trabajar con el botón Modificar Parte 1 -> Acción al seleccionar la tabla <br>
+10.1 Comenzamos a trabajar con el botón Modificar Parte 2 -> Creamos el campo para el idLibro <br>
+10.1 Comenzamos a trabajar con el botón Modificar Parte 3 -> Continuamos con la carga del libro seleccionado <br>
+10.1 Comenzamos a trabajar con el botón Modificar Parte 4 -> Acción con el botón Modificar <br>
+10.1 Comenzamos a trabajar con el botón Modificar Parte 5 -> Terminando con el botón Modificar <br>
+10.2 Eliminar Libro -> Botón eliminar  <br>
+10.3 Pruebas con la aplicación terminada Parte 1 -> Pruebas y sugerencias de configuración <br>
+10.3 Pruebas con la aplicación terminada Parte 2 -> Desactivamos la edición desde la tabla <br>
+10.3 Pruebas con la aplicación terminada Parte 3 -> Desactivar la selección múltiple de registros en la tabla <br>
+</details>
+
 
 **JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
 
@@ -190,7 +205,29 @@
 
 </details>
 
+9. [SEMANA 10 - Proyecto con stack pern por Daniel Guerrero -> Parte 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
 
+<details>
+<summary> Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5 </summary><br>
+9.1 Terminando con el backend Parte 1 -> Post de Registro <br>
+9.1 Terminando con el backend Parte 2 -> Formulario Login <br>
+9.1 Terminando con el backend Parte 3 -> Post Login y Context  <br>
+9.1 Terminando con el backend Parte 4 -> Mejora de Login y Registro <br>
+9.1 Terminando con el backend Parte 5 -> Back end Errors <br>
+9.2 Vamos ahora con el frontend Parte 1 -> Front end Errors <br>
+9.2 Vamos ahora con el frontend Parte 2 -> Navbar <br>
+9.2 Vamos ahora con el frontend Parte 3 -> Protected Routes <br> 
+9.2 Vamos ahora con el frontend Parte 4 -> Formulario de Tareas <br>
+9.2 Vamos ahora con el frontend Parte 5 -> Listar, Componente y Eliminar tarea <br>
+9.3 Continuamos ya para terminar Parte 1 -> Tareas Contexts <br>
+9.3 Continuamos ya para terminar Parte 2 -> Editar tareas <br>
+9.3 Continuamos ya para terminar Parte 3 -> Actualizar tareas <br>
+9.4 Experiencia de usuario Parte -> 1 <br>
+9.4 Experiencia de usuario Parte -> 2 <br>
+9.5 Preparación para producción <br>
+9.6 Deploy con Railway y Fin del Proyecto <br>
+
+</details>
 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
@@ -324,4 +361,15 @@
 9.1 Introducción al callback hell -> ir al infierno<br>
 9.2 Presentamos un callback hell real<br>
 9.3 Ahora veremos -> Como solucionar un callback hell<br>
+</details>
+
+8. [SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
+
+<details>
+<summary> Clase 10 Promises -> resolve reject - 18 de octubre de 2023 </summary><br>
+10.1 Introducción a las promesas -> al final estará el video del canal HolaMundo <br>
+10.2 Aplicando Promise en la función hola -> debajo pongo el enlace a ES6 <br>
+10.3 Aplicando Promise en la función adios <br>
+10.4 Aplicando Promise en la función hablar
+10.5 Utilizamos reject con el .catch
 </details>
