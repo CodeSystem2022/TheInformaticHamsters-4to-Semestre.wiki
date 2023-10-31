@@ -112,6 +112,19 @@
 </details>
 
 
+11. [Clase 11 Proyecto Matías Carballo Parte 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Java%20Matias%20Carballo)
+
+<details>
+<summary> Clase 11 Proyecto Matías Carballo Parte 1 -  25 de octubre de 2023 </summary><br>
+11.1 Introducción y presentación del proyecto. <br>
+11.2 Explicación del archivo porm.xml. <br>
+11.3 Explicación del archivo application.yml con variables de entorno. <br>
+11.4 Explicación Patrones de Diseño utilizados. <br>
+11.5 Explicación del Repository. <br>
+
+</details>
+
+
 **JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -208,7 +221,7 @@
 9. [SEMANA 10 - Proyecto con stack pern por Daniel Guerrero -> Parte 5](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
 
 <details>
-<summary> Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5 </summary><br>
+<summary> Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5 - lunes, 23 de octubre de 2023 </summary><br>
 9.1 Terminando con el backend Parte 1 -> Post de Registro <br>
 9.1 Terminando con el backend Parte 2 -> Formulario Login <br>
 9.1 Terminando con el backend Parte 3 -> Post Login y Context  <br>
@@ -229,6 +242,8 @@
 
 </details>
 
+
+1O. 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
 
@@ -305,6 +320,18 @@
 8.1 Vamos a entrar en los diferentes enlaces -> leer la información e installar<br>
 </details>
 
+8. [SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Python_avanzado)
+
+<details>
+<summary> Clase 09 Python en Entorno Profesional -> Parte 2 - 23 de octubre de 2023 </summary><br>
+9.1 Terminal Linux -> Comandos para iniciar Python Profesional. <br>
+9.2 Comandos para utilizar e instalar dependencias. <br>
+9.3 Más instalaciones por hacer y extensiones para VSC. <br>
+9.4 Configuraciones, instalaciones para solucionar posibles errores. <br>
+9.5 Como se ejecutan desde la terminal los archivos.py. <br>
+9.6 Creamos el repositorio en GitHub desde la terminal. <br>
+9.7 Solucionamos fallas en GitHub -> Guía y enlace desde YouTube. <br>
+</details>
 
 **NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -363,7 +390,7 @@
 9.3 Ahora veremos -> Como solucionar un callback hell<br>
 </details>
 
-8. [SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
+8. [SEMANA 10 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
 
 <details>
 <summary> Clase 10 Promises -> resolve reject - 18 de octubre de 2023 </summary><br>
@@ -372,4 +399,15 @@
 10.3 Aplicando Promise en la función adios <br>
 10.4 Aplicando Promise en la función hablar
 10.5 Utilizamos reject con el .catch
+</details>
+
+9. [SEMANA 11](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
+
+<details>
+<summary> Clase 11 async await - 25 de octubre de 2023 </summary><br>
+11.1 Introducción con la teoría de async/await. <br>
+11.2 Creamos el archivo -> asyncAwait.js y comenzamos a trabajar aplicando teoría. <br>
+11.3 Vamos avanzando en las pruebas de asincronía. <br>
+11.4 Definimos los resultados con async/await. <br>
+
 </details>
