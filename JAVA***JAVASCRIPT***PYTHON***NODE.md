@@ -243,7 +243,6 @@
 </details>
 
 
-1O. 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
 
