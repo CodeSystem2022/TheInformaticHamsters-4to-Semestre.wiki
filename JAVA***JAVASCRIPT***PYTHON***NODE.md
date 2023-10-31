@@ -87,6 +87,15 @@
 8.3 Avanzamos con swing y la tabla -> JTable <br>
 </details>
 
+9. [SEMANA 9 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 04](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Tienda%20de%20Libros%20con%20SpringBoot)
+
+<details>
+<summary> Clase 09 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 04 </summary><br>
+9.1 Armando la gráfica con Swing -> JLabel y JTextField <br>
+9.2 Agregando los botones <br>
+9.3 Acción del botón Agregar -> Agregar libro con Swing <br>
+</details>
+
 
 **JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
 
@@ -167,6 +176,17 @@
 7.4 Cookies -> Guardar el token en una cookie<br>
 7.5 Creación de un middleware -> auth.middleware.js<br>
 
+</details>
+
+8. [SEMANA 9 - Proyecto con stack pern por Daniel Guerrero -> Parte 4 ](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT/Proyecto%20Pern%20Stack)
+
+<details>
+<summary> Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4 </summary><br>
+8.1 Inicio de sesión -> signin<br>
+8.2 Cierre de sesión -> signout<br>
+8.3 Relacionamos las tareas con el usuario -> Se utiliza el md5 para el avatar<br>
+8.4 Configuración frontend -> inicio y creación de rutas<br>
+8.5 Formulario de registro<br>
 
 </details>
 
@@ -241,6 +261,13 @@
 7.2 Abriendo un poco el código y explicando lo que sucede<br>
 </details>
 
+7. [SEMANA 9](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Tecnicatura4S/ProyectoPython/Clase01)
+
+<details>
+<summary> Clase 08 Python en Entorno Profesional -> Parte 1 </summary><br>
+8.1 Vamos a entrar en los diferentes enlaces -> leer la información e installar<br>
+</details>
+
 
 **NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -288,4 +315,13 @@
 8.3 Generamos un callback<br>
 8.4 Hacemos cambios hacía un algoritmo más complejo<br>
 8.5 Últimas pruebas -> aclaramos conceptos, variables compartidas y error<br>
+</details>
+
+7. [SEMANA 9](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/02-Fundamentos_node)
+
+<details>
+<summary> Clase 09 Callback Hell -> factorizar o sufrir </summary><br>
+9.1 Introducción al callback hell -> ir al infierno<br>
+9.2 Presentamos un callback hell real<br>
+9.3 Ahora veremos -> Como solucionar un callback hell<br>
 </details>
