@@ -258,7 +258,7 @@
 10. [SEMANA 11 -Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT)
 
 <details>
-<summary> Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4 </summary><br>
+<summary> Clase 10 Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1 </summary><br>
 10.1 Introducción by Osman <br>
 10.2 Vite, configuración Router, Context, API y Ruta protegida by Tamara <br>
 10.3 Auth con Email y Contraseña -> Login & Register by Tamara <br>
