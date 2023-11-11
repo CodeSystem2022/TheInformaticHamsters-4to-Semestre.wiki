@@ -124,6 +124,19 @@
 
 </details>
 
+12. [Clase 12 Proyecto Matías Carballo Parte 2](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVA/Proyecto%20Java%20Matias%20Carballo)
+
+<details>
+<summary> Clase 12 Proyecto Matías Carballo Parte 2 -  01 de noviembre de 2023 </summary><br>
+12.1 Explicación Service <br>
+12.2 Explicación Controller <br>
+12.3 Explicación Exceptions <br>
+12.4 Explicación Cors <br>
+12.5 Explicación Open Api <br>
+12.6 Explicación Postman <br>
+
+</details>
+
 
 **JAVASCRIPT** <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40" height="40"></a>
 
@@ -242,6 +255,16 @@
 
 </details>
 
+10. [SEMANA 11 -Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/JAVASCRIPT)
+
+<details>
+<summary> Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4 </summary><br>
+10.1 Introducción by Osman <br>
+10.2 Vite, configuración Router, Context, API y Ruta protegida by Tamara <br>
+10.3 Auth con Email y Contraseña -> Login & Register by Tamara <br>
+
+</details>
+
 
 
 **PYTHON** <a href="https://www.python.org"><img src="https://miro.medium.com/v2/resize:fit:378/1*y6zvdl68fA-5nd9v-StFMg.png" alt="Python" width="90" height="90"></a>
@@ -332,6 +355,20 @@
 9.7 Solucionamos fallas en GitHub -> Guía y enlace desde YouTube. <br>
 </details>
 
+9. [SEMANA 11](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/PYTHON/Python_avanzado)
+
+<details>
+<summary> Clase 10 Python en Entorno Profesional -> Parte 3 - 30 de octubre de 2023 </summary><br>
+10.1 Configuramos el gitignore y el README.md <br>
+10.2 Creamos la carpeta game con el archivo main.py <br>
+10.3 ¿Qué es pip? -> el gestor de paquetes de python <br>
+10.4 Instalación global de matplotlib <br>
+10.5 Instalación del entorno virtual con los paquetes necesarios <br>
+10.6 Creamos los archivos de main.py y charts.py <br>
+10.7 Configuramos el main.py y ejecutamos <br>
+
+</details>
+
 **NODE**  <a href="https://nodejs.org/"><img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100"></a>
 ----------------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE/01-Hola-mundo)
@@ -408,5 +445,16 @@
 11.2 Creamos el archivo -> asyncAwait.js y comenzamos a trabajar aplicando teoría. <br>
 11.3 Vamos avanzando en las pruebas de asincronía. <br>
 11.4 Definimos los resultados con async/await. <br>
+
+</details>
+
+10. [SEMANA 12](https://github.com/CodeSystem2022/TheInformaticHamsters-4to-Semestre/tree/main/NODE)
+
+<details>
+<summary> Clase 12 Módulos -> global- 01 de noviembre de 2023 </summary><br>
+12.1 Introducción a módulos -> creamos una carpeta: modulos y un archivo: globales.js <br>
+12.2 Veamos más documentación y hacemos pruebas -> global....setInterval <br> 
+12.3 Vamos a ejecutar varias herramientas del módulo global -> setInterval, setImmediate, require, process...__dirname, __filename <br>
+12.4 Variables globales <br>
 
 </details>
